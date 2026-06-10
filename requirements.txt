@@ -1,0 +1,29 @@
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Database — psycopg3 (Python 3.14 compatible, replaces asyncpg)
+sqlalchemy[asyncio]
+psycopg[binary,pool]
+alembic
+
+# Redis
+redis[asyncio]
+
+# Validation & settings
+pydantic
+pydantic-settings
+email-validator
+
+# Auth
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Notifications (FCM)
+firebase-admin
+
+# Testing
+pytest
+pytest-asyncio
+httpx
